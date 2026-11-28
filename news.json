@@ -1,11 +1,23 @@
 {
-  "updated": "2026-11-28T14:55:09Z",
+  "updated": "2026-11-28T23:14:29Z",
   "items": [
     {
       "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
       "link": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
       "pubDate": "Sat, 28 Nov 2026 13:38:11 +0530",
       "source": "The Hacker News"
+    },
+    {
+      "title": "College Board confirms data breach after unauthorized password changes",
+      "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+      "pubDate": "Sat, 28 Nov 2026 12:45:59 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+      "link": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+      "pubDate": "Sat, 28 Nov 2026 10:32:49 -0500",
+      "source": "BleepingComputer"
     },
     {
       "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
@@ -41,18 +53,6 @@
       "title": "New Boston Scientific data breach exposes personal, medical info",
       "link": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
       "pubDate": "Fri, 27 Nov 2026 13:57:42 -0500",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "Unpatched Cacti zero-day with public PoC gives remote code execution",
-      "link": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/",
-      "pubDate": "Fri, 27 Nov 2026 12:06:13 -0500",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "US Air Force cloud platform reportedly hacked in latest federal breach",
-      "link": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
-      "pubDate": "Fri, 27 Nov 2026 10:09:40 -0500",
       "source": "BleepingComputer"
     }
   ]
