@@ -1,6 +1,12 @@
 {
-  "updated": "2026-11-29T05:05:59Z",
+  "updated": "2026-11-29T14:54:13Z",
   "items": [
+    {
+      "title": "Webz.io launches self-service dark web APIs with free monthly credits",
+      "link": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+      "pubDate": "Sun, 29 Nov 2026 09:20:29 -0500",
+      "source": "BleepingComputer"
+    },
     {
       "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
       "link": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
@@ -47,12 +53,6 @@
       "title": "pCloud confirms password manager hack after suspicious login alerts",
       "link": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
       "pubDate": "Fri, 27 Nov 2026 14:26:04 -0500",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "New Boston Scientific data breach exposes personal, medical info",
-      "link": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
-      "pubDate": "Fri, 27 Nov 2026 13:57:42 -0500",
       "source": "BleepingComputer"
     }
   ]
