@@ -1,6 +1,12 @@
 {
-  "updated": "2026-11-29T14:54:13Z",
+  "updated": "2026-11-29T23:37:33Z",
   "items": [
+    {
+      "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+      "link": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+      "pubDate": "Sun, 29 Nov 2026 10:16:42 -0500",
+      "source": "BleepingComputer"
+    },
     {
       "title": "Webz.io launches self-service dark web APIs with free monthly credits",
       "link": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
@@ -48,12 +54,6 @@
       "link": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html",
       "pubDate": "Fri, 27 Nov 2026 14:59:30 +0530",
       "source": "The Hacker News"
-    },
-    {
-      "title": "pCloud confirms password manager hack after suspicious login alerts",
-      "link": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
-      "pubDate": "Fri, 27 Nov 2026 14:26:04 -0500",
-      "source": "BleepingComputer"
     }
   ]
 }
