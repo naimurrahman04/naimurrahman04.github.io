@@ -1,59 +1,59 @@
 {
-  "updated": "2026-12-02T14:47:16Z",
+  "updated": "2026-12-03T19:13:45Z",
   "items": [
     {
-      "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
-      "link": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
-      "pubDate": "Wed, 02 Dec 2026 19:00:23 +0530",
+      "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
+      "link": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
+      "pubDate": "Thu, 03 Dec 2026 23:13:10 +0530",
       "source": "The Hacker News"
     },
     {
-      "title": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
-      "link": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
-      "pubDate": "Wed, 02 Dec 2026 17:00:00 +0530",
+      "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
+      "link": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+      "pubDate": "Thu, 03 Dec 2026 22:54:41 +0530",
       "source": "The Hacker News"
     },
     {
-      "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
-      "link": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
-      "pubDate": "Wed, 02 Dec 2026 14:56:17 +0530",
+      "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
+      "link": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+      "pubDate": "Thu, 03 Dec 2026 22:34:49 +0530",
       "source": "The Hacker News"
     },
     {
-      "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
-      "link": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
-      "pubDate": "Wed, 02 Dec 2026 11:52:12 +0530",
+      "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
+      "link": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
+      "pubDate": "Thu, 03 Dec 2026 19:43:09 +0530",
       "source": "The Hacker News"
     },
     {
-      "title": "WhatsApp blocks logins on iPhones running older iOS versions",
-      "link": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/",
-      "pubDate": "Wed, 02 Dec 2026 08:05:42 -0500",
+      "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
+      "link": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
+      "pubDate": "Thu, 03 Dec 2026 18:04:55 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
+      "link": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
+      "pubDate": "Thu, 03 Dec 2026 10:01:11 -0500",
       "source": "BleepingComputer"
     },
     {
-      "title": "HPE warns of hardcoded credentials in Networking COP platform",
-      "link": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
-      "pubDate": "Wed, 02 Dec 2026 06:31:04 -0500",
+      "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
+      "link": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
+      "pubDate": "Thu, 03 Dec 2026 09:14:17 -0500",
       "source": "BleepingComputer"
     },
     {
-      "title": "FBI warns of scammers impersonating European venture capitalists",
-      "link": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
-      "pubDate": "Wed, 02 Dec 2026 05:16:28 -0500",
+      "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
+      "link": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
+      "pubDate": "Thu, 03 Dec 2026 08:30:00 -0500",
       "source": "BleepingComputer"
     },
     {
-      "title": "Google upgrades Android security and scam protection features",
-      "link": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/",
-      "pubDate": "Wed, 02 Dec 2026 03:54:02 -0500",
+      "title": "UK announces ransomware payment ban for public sector orgs",
+      "link": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
+      "pubDate": "Thu, 03 Dec 2026 06:33:14 -0500",
       "source": "BleepingComputer"
-    },
-    {
-      "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
-      "link": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
-      "pubDate": "Tue, 01 Dec 2026 22:20:26 +0530",
-      "source": "The Hacker News"
     }
   ]
 }
