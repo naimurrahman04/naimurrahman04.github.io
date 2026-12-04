@@ -1,58 +1,58 @@
 {
-  "updated": "2026-12-03T19:13:45Z",
+  "updated": "2026-12-04T12:31:43Z",
   "items": [
     {
-      "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
-      "link": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
-      "pubDate": "Thu, 03 Dec 2026 23:13:10 +0530",
+      "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+      "link": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+      "pubDate": "Fri, 04 Dec 2026 17:32:04 +0530",
       "source": "The Hacker News"
     },
     {
-      "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
-      "link": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
-      "pubDate": "Thu, 03 Dec 2026 22:54:41 +0530",
+      "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+      "link": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+      "pubDate": "Fri, 04 Dec 2026 17:06:14 +0530",
       "source": "The Hacker News"
     },
     {
-      "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
-      "link": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
-      "pubDate": "Thu, 03 Dec 2026 22:34:49 +0530",
+      "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
+      "link": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+      "pubDate": "Fri, 04 Dec 2026 16:31:47 +0530",
       "source": "The Hacker News"
     },
     {
-      "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
-      "link": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
-      "pubDate": "Thu, 03 Dec 2026 19:43:09 +0530",
+      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+      "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+      "pubDate": "Fri, 04 Dec 2026 15:26:39 +0530",
       "source": "The Hacker News"
     },
     {
-      "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
-      "link": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
-      "pubDate": "Thu, 03 Dec 2026 18:04:55 +0530",
+      "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+      "link": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
+      "pubDate": "Fri, 04 Dec 2026 12:56:58 +0530",
       "source": "The Hacker News"
     },
     {
-      "title": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
-      "link": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
-      "pubDate": "Thu, 03 Dec 2026 10:01:11 -0500",
+      "title": "Hackers now exploiting critical Veeam flaws patched in August",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+      "pubDate": "Fri, 04 Dec 2026 05:50:25 -0500",
       "source": "BleepingComputer"
     },
     {
-      "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
-      "link": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
-      "pubDate": "Thu, 03 Dec 2026 09:14:17 -0500",
+      "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
+      "link": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
+      "pubDate": "Fri, 04 Dec 2026 04:44:22 -0500",
       "source": "BleepingComputer"
     },
     {
-      "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
-      "link": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
-      "pubDate": "Thu, 03 Dec 2026 08:30:00 -0500",
+      "title": "Woolworths discloses data breach affecting up to 14 million Australians",
+      "link": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
+      "pubDate": "Fri, 04 Dec 2026 03:38:40 -0500",
       "source": "BleepingComputer"
     },
     {
-      "title": "UK announces ransomware payment ban for public sector orgs",
-      "link": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
-      "pubDate": "Thu, 03 Dec 2026 06:33:14 -0500",
+      "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
+      "link": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+      "pubDate": "Fri, 04 Dec 2026 02:37:14 -0500",
       "source": "BleepingComputer"
     }
   ]
