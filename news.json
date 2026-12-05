@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-05T15:03:01Z",
+  "updated": "2026-12-05T23:43:52Z",
   "items": [
+    {
+      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+      "link": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+      "pubDate": "Sat, 05 Dec 2026 23:42:30 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+      "link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+      "pubDate": "Sat, 05 Dec 2026 22:58:53 +0530",
+      "source": "The Hacker News"
+    },
     {
       "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
       "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
@@ -20,39 +32,27 @@
       "source": "The Hacker News"
     },
     {
-      "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
-      "link": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
-      "pubDate": "Sat, 05 Dec 2026 11:25:22 +0530",
-      "source": "The Hacker News"
+      "title": "Mixpanel discloses new security breach impacting customers",
+      "link": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+      "pubDate": "Sat, 05 Dec 2026 15:33:30 -0500",
+      "source": "BleepingComputer"
     },
     {
-      "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
-      "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
-      "pubDate": "Sat, 05 Dec 2026 11:21:09 +0530",
-      "source": "The Hacker News"
+      "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+      "link": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+      "pubDate": "Sat, 05 Dec 2026 14:29:11 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "GL.iNet admits using reverse shells on routers during breach response",
+      "link": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+      "pubDate": "Sat, 05 Dec 2026 10:05:15 -0500",
+      "source": "BleepingComputer"
     },
     {
       "title": "CTM360: Fake Google Play and App Store pages push casino scams",
       "link": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
       "pubDate": "Sat, 05 Dec 2026 09:10:19 -0500",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "G.SKILL website hacked to distribute malware in software downloads",
-      "link": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
-      "pubDate": "Fri, 04 Dec 2026 16:56:42 -0500",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
-      "link": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
-      "pubDate": "Fri, 04 Dec 2026 14:18:19 -0500",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
-      "link": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
-      "pubDate": "Fri, 04 Dec 2026 13:09:49 -0500",
       "source": "BleepingComputer"
     }
   ]
