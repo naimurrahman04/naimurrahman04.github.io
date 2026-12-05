@@ -1,6 +1,12 @@
 {
-  "updated": "2026-12-04T12:31:43Z",
+  "updated": "2026-12-05T00:31:16Z",
   "items": [
+    {
+      "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+      "link": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+      "pubDate": "Fri, 04 Dec 2026 21:46:11 +0530",
+      "source": "The Hacker News"
+    },
     {
       "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
       "link": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
@@ -26,33 +32,27 @@
       "source": "The Hacker News"
     },
     {
-      "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
-      "link": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
-      "pubDate": "Fri, 04 Dec 2026 12:56:58 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Hackers now exploiting critical Veeam flaws patched in August",
-      "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
-      "pubDate": "Fri, 04 Dec 2026 05:50:25 -0500",
+      "title": "G.SKILL website hacked to distribute malware in software downloads",
+      "link": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+      "pubDate": "Fri, 04 Dec 2026 16:56:42 -0500",
       "source": "BleepingComputer"
     },
     {
-      "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
-      "link": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
-      "pubDate": "Fri, 04 Dec 2026 04:44:22 -0500",
+      "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+      "link": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+      "pubDate": "Fri, 04 Dec 2026 14:18:19 -0500",
       "source": "BleepingComputer"
     },
     {
-      "title": "Woolworths discloses data breach affecting up to 14 million Australians",
-      "link": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
-      "pubDate": "Fri, 04 Dec 2026 03:38:40 -0500",
+      "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+      "link": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+      "pubDate": "Fri, 04 Dec 2026 13:09:49 -0500",
       "source": "BleepingComputer"
     },
     {
-      "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
-      "link": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
-      "pubDate": "Fri, 04 Dec 2026 02:37:14 -0500",
+      "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+      "link": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
+      "pubDate": "Fri, 04 Dec 2026 10:00:10 -0500",
       "source": "BleepingComputer"
     }
   ]
