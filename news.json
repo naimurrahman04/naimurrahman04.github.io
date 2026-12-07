@@ -1,59 +1,59 @@
 {
-  "updated": "2026-12-07T05:46:22Z",
+  "updated": "2026-12-07T18:11:23Z",
   "items": [
     {
-      "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
-      "link": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
-      "pubDate": "Sun, 06 Dec 2026 16:27:55 -0500",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "Liberty Mutual investigates data breach after hackers email customers",
-      "link": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
-      "pubDate": "Sun, 06 Dec 2026 16:01:30 -0500",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "Principal Financial Group hit by cyberattack, takes systems offline",
-      "link": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
-      "pubDate": "Sun, 06 Dec 2026 13:36:49 -0500",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "FBI urges automated defenses against AI-powered cyberattacks",
-      "link": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
-      "pubDate": "Sun, 06 Dec 2026 12:23:14 -0500",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "Monash IVF data breach exposes fertility, patient data",
-      "link": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
-      "pubDate": "Sun, 06 Dec 2026 10:13:25 -0500",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
-      "link": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
-      "pubDate": "Sat, 05 Dec 2026 23:42:30 +0530",
+      "title": "\u26a1 Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+      "link": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+      "pubDate": "Mon, 07 Dec 2026 21:42:42 +0530",
       "source": "The Hacker News"
     },
     {
-      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
-      "link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
-      "pubDate": "Sat, 05 Dec 2026 22:58:53 +0530",
+      "title": "The Detection Gap AI-driven Attackers Are Exploiting\u2014And How to Close It",
+      "link": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
+      "pubDate": "Mon, 07 Dec 2026 19:14:30 +0530",
       "source": "The Hacker News"
     },
     {
-      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-      "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
-      "pubDate": "Sat, 05 Dec 2026 16:47:01 +0530",
+      "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+      "link": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+      "pubDate": "Mon, 07 Dec 2026 18:26:26 +0530",
       "source": "The Hacker News"
     },
     {
-      "title": "The State of Cybersecurity in the Age of AI",
-      "link": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
-      "pubDate": "Sat, 05 Dec 2026 16:46:48 +0530",
+      "title": "Poland\u2019s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
+      "link": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
+      "pubDate": "Mon, 07 Dec 2026 17:09:40 +0530",
       "source": "The Hacker News"
+    },
+    {
+      "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+      "link": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+      "pubDate": "Mon, 07 Dec 2026 13:58:10 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
+      "link": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
+      "pubDate": "Mon, 07 Dec 2026 10:00:10 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "DoorDash hack allegedly exposed 274 million email addresses",
+      "link": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
+      "pubDate": "Mon, 07 Dec 2026 09:51:42 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "TeamViewer urges customers to patch max severity RCE chain",
+      "link": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
+      "pubDate": "Mon, 07 Dec 2026 07:21:42 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "NRG Energy discloses data breach exposing customer information",
+      "link": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
+      "pubDate": "Mon, 07 Dec 2026 06:18:27 -0500",
+      "source": "BleepingComputer"
     }
   ]
 }
