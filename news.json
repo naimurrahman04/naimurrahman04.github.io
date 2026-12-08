@@ -1,58 +1,58 @@
 {
-  "updated": "2026-12-08T09:27:10Z",
+  "updated": "2026-12-08T22:56:51Z",
   "items": [
     {
-      "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
-      "link": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
-      "pubDate": "Tue, 08 Dec 2026 13:14:42 +0530",
+      "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
+      "link": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+      "pubDate": "Tue, 08 Dec 2026 22:11:03 +0530",
       "source": "The Hacker News"
     },
     {
-      "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
-      "link": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
-      "pubDate": "Tue, 08 Dec 2026 11:40:57 +0530",
+      "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
+      "link": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
+      "pubDate": "Tue, 08 Dec 2026 19:01:48 +0530",
       "source": "The Hacker News"
     },
     {
-      "title": "Woolworths shuts down website, online shopping after new breach",
-      "link": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
-      "pubDate": "Tue, 08 Dec 2026 03:38:40 -0500",
+      "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
+      "link": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
+      "pubDate": "Tue, 08 Dec 2026 18:20:20 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
+      "link": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
+      "pubDate": "Tue, 08 Dec 2026 17:09:46 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
+      "link": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
+      "pubDate": "Tue, 08 Dec 2026 16:50:18 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
+      "pubDate": "Tue, 08 Dec 2026 17:26:09 -0500",
       "source": "BleepingComputer"
     },
     {
-      "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
-      "link": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
-      "pubDate": "Tue, 08 Dec 2026 02:36:09 -0500",
+      "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
+      "link": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
+      "pubDate": "Tue, 08 Dec 2026 16:55:55 -0500",
       "source": "BleepingComputer"
     },
     {
-      "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
-      "link": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
-      "pubDate": "Mon, 07 Dec 2026 23:20:04 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "\u26a1 Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
-      "link": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
-      "pubDate": "Mon, 07 Dec 2026 21:42:42 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "The Detection Gap AI-driven Attackers Are Exploiting\u2014And How to Close It",
-      "link": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
-      "pubDate": "Mon, 07 Dec 2026 19:14:30 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "AARP takes systems offline over AI-related security concerns",
-      "link": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
-      "pubDate": "Mon, 07 Dec 2026 20:25:53 -0500",
+      "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
+      "link": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
+      "pubDate": "Tue, 08 Dec 2026 15:55:48 -0500",
       "source": "BleepingComputer"
     },
     {
-      "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
-      "link": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
-      "pubDate": "Mon, 07 Dec 2026 17:32:02 -0500",
+      "title": "Microsoft releases Windows 10 KB5134642 extended security update",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/",
+      "pubDate": "Tue, 08 Dec 2026 14:55:16 -0500",
       "source": "BleepingComputer"
     }
   ]
