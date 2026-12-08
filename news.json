@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-07T18:11:23Z",
+  "updated": "2026-12-08T09:27:10Z",
   "items": [
+    {
+      "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
+      "link": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
+      "pubDate": "Tue, 08 Dec 2026 13:14:42 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+      "link": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
+      "pubDate": "Tue, 08 Dec 2026 11:40:57 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Woolworths shuts down website, online shopping after new breach",
+      "link": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
+      "pubDate": "Tue, 08 Dec 2026 03:38:40 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
+      "link": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
+      "pubDate": "Tue, 08 Dec 2026 02:36:09 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+      "link": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+      "pubDate": "Mon, 07 Dec 2026 23:20:04 +0530",
+      "source": "The Hacker News"
+    },
     {
       "title": "\u26a1 Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
       "link": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
@@ -14,45 +44,15 @@
       "source": "The Hacker News"
     },
     {
-      "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
-      "link": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
-      "pubDate": "Mon, 07 Dec 2026 18:26:26 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Poland\u2019s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
-      "link": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
-      "pubDate": "Mon, 07 Dec 2026 17:09:40 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
-      "link": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
-      "pubDate": "Mon, 07 Dec 2026 13:58:10 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
-      "link": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
-      "pubDate": "Mon, 07 Dec 2026 10:00:10 -0500",
+      "title": "AARP takes systems offline over AI-related security concerns",
+      "link": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
+      "pubDate": "Mon, 07 Dec 2026 20:25:53 -0500",
       "source": "BleepingComputer"
     },
     {
-      "title": "DoorDash hack allegedly exposed 274 million email addresses",
-      "link": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
-      "pubDate": "Mon, 07 Dec 2026 09:51:42 -0500",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "TeamViewer urges customers to patch max severity RCE chain",
-      "link": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
-      "pubDate": "Mon, 07 Dec 2026 07:21:42 -0500",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "NRG Energy discloses data breach exposing customer information",
-      "link": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
-      "pubDate": "Mon, 07 Dec 2026 06:18:27 -0500",
+      "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+      "pubDate": "Mon, 07 Dec 2026 17:32:02 -0500",
       "source": "BleepingComputer"
     }
   ]
