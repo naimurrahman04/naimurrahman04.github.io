@@ -1,58 +1,58 @@
 {
-  "updated": "2026-12-09T09:06:03Z",
+  "updated": "2026-12-10T02:09:52Z",
   "items": [
     {
-      "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
-      "link": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
-      "pubDate": "Wed, 09 Dec 2026 12:34:21 +0530",
+      "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
+      "link": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
+      "pubDate": "Wed, 09 Dec 2026 22:58:54 +0530",
       "source": "The Hacker News"
     },
     {
-      "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
-      "link": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
-      "pubDate": "Wed, 09 Dec 2026 12:12:54 +0530",
+      "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+      "link": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
+      "pubDate": "Wed, 09 Dec 2026 20:24:01 +0530",
       "source": "The Hacker News"
     },
     {
-      "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
-      "link": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
-      "pubDate": "Wed, 09 Dec 2026 11:52:36 +0530",
+      "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
+      "link": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
+      "pubDate": "Wed, 09 Dec 2026 19:57:04 +0530",
       "source": "The Hacker News"
     },
     {
-      "title": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
-      "link": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
-      "pubDate": "Wed, 09 Dec 2026 11:52:09 +0530",
+      "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
+      "link": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
+      "pubDate": "Wed, 09 Dec 2026 18:10:00 +0530",
       "source": "The Hacker News"
     },
     {
-      "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
-      "link": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
-      "pubDate": "Wed, 09 Dec 2026 10:22:38 +0530",
+      "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
+      "link": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
+      "pubDate": "Wed, 09 Dec 2026 17:00:00 +0530",
       "source": "The Hacker News"
     },
     {
-      "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
-      "pubDate": "Wed, 09 Dec 2026 04:00:37 -0500",
+      "title": "HashiCorp confirms Terraform cloud breach, suspends services",
+      "link": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
+      "pubDate": "Wed, 09 Dec 2026 18:05:10 -0500",
       "source": "BleepingComputer"
     },
     {
-      "title": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
-      "link": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/",
-      "pubDate": "Wed, 09 Dec 2026 03:25:38 -0500",
+      "title": "Bare metal host Latitude.sh breach led to customer server hacks",
+      "link": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
+      "pubDate": "Wed, 09 Dec 2026 15:57:15 -0500",
       "source": "BleepingComputer"
     },
     {
-      "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
-      "link": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
-      "pubDate": "Tue, 08 Dec 2026 17:56:57 -0500",
+      "title": "ClickFix attacks install OpenCode AI agent to steal victim\u2019s data",
+      "link": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
+      "pubDate": "Wed, 09 Dec 2026 15:11:08 -0500",
       "source": "BleepingComputer"
     },
     {
-      "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
-      "pubDate": "Tue, 08 Dec 2026 17:26:09 -0500",
+      "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+      "link": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
+      "pubDate": "Wed, 09 Dec 2026 10:52:58 -0500",
       "source": "BleepingComputer"
     }
   ]
