@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-11T13:15:01Z",
+  "updated": "2026-12-12T09:04:00Z",
   "items": [
+    {
+      "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+      "pubDate": "Fri, 11 Dec 2026 22:11:37 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+      "link": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+      "pubDate": "Fri, 11 Dec 2026 19:07:18 +0530",
+      "source": "The Hacker News"
+    },
     {
       "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
       "link": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
@@ -20,39 +32,27 @@
       "source": "The Hacker News"
     },
     {
-      "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
-      "link": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
-      "pubDate": "Fri, 11 Dec 2026 13:43:21 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
-      "link": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
-      "pubDate": "Fri, 11 Dec 2026 12:49:57 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "GitHub says hackers breached 4,300 internal repos in May incident",
-      "link": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
-      "pubDate": "Fri, 11 Dec 2026 05:58:58 -0500",
+      "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+      "link": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+      "pubDate": "Fri, 11 Dec 2026 15:16:48 -0500",
       "source": "BleepingComputer"
     },
     {
-      "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
-      "pubDate": "Fri, 11 Dec 2026 04:34:17 -0500",
+      "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
+      "link": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
+      "pubDate": "Fri, 11 Dec 2026 14:28:28 -0500",
       "source": "BleepingComputer"
     },
     {
-      "title": "Microsoft confirms Windows Hello issues after December updates",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
-      "pubDate": "Fri, 11 Dec 2026 03:23:15 -0500",
+      "title": "Czech government shuts down IT systems to contain cyberattack",
+      "link": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
+      "pubDate": "Fri, 11 Dec 2026 13:20:25 -0500",
       "source": "BleepingComputer"
     },
     {
-      "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
-      "link": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
-      "pubDate": "Fri, 11 Dec 2026 02:04:46 -0500",
+      "title": "Unpatched critical orjson Python library flaws allow code execution",
+      "link": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
+      "pubDate": "Fri, 11 Dec 2026 12:48:35 -0500",
       "source": "BleepingComputer"
     }
   ]
