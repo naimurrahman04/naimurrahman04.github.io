@@ -1,58 +1,58 @@
 {
-  "updated": "2026-12-15T09:54:50Z",
+  "updated": "2026-12-16T05:29:17Z",
   "items": [
     {
-      "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
-      "link": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
-      "pubDate": "Tue, 15 Dec 2026 14:57:30 +0530",
+      "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+      "link": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+      "pubDate": "Tue, 15 Dec 2026 21:52:43 +0530",
       "source": "The Hacker News"
     },
     {
-      "title": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
-      "link": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
-      "pubDate": "Tue, 15 Dec 2026 14:16:42 +0530",
+      "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
+      "link": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
+      "pubDate": "Tue, 15 Dec 2026 21:40:25 +0530",
       "source": "The Hacker News"
     },
     {
-      "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
-      "link": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
-      "pubDate": "Tue, 15 Dec 2026 03:55:30 -0500",
+      "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
+      "link": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
+      "pubDate": "Tue, 15 Dec 2026 19:57:17 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
+      "link": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
+      "pubDate": "Tue, 15 Dec 2026 18:10:00 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+      "link": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+      "pubDate": "Tue, 15 Dec 2026 18:05:00 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+      "pubDate": "Tue, 15 Dec 2026 15:53:52 -0500",
       "source": "BleepingComputer"
     },
     {
-      "title": "Microsoft pushes emergency hotpatch for Windows startup issues",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/",
-      "pubDate": "Tue, 15 Dec 2026 03:47:51 -0500",
+      "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+      "link": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+      "pubDate": "Tue, 15 Dec 2026 15:00:03 -0500",
       "source": "BleepingComputer"
     },
     {
-      "title": "Barnes & Noble discloses data breach exposing customer info",
-      "link": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
-      "pubDate": "Tue, 15 Dec 2026 02:29:12 -0500",
+      "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
+      "pubDate": "Tue, 15 Dec 2026 11:18:25 -0500",
       "source": "BleepingComputer"
     },
     {
-      "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
-      "link": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
-      "pubDate": "Mon, 14 Dec 2026 22:31:55 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Police Seize Over 300 Servers and Domains, \u20ac3 Million in Akira Ransomware Takedown",
-      "link": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
-      "pubDate": "Mon, 14 Dec 2026 22:22:05 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
-      "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
-      "pubDate": "Mon, 14 Dec 2026 21:07:39 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
-      "link": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
-      "pubDate": "Mon, 14 Dec 2026 16:56:54 -0500",
+      "title": "Trend Micro discloses data breach after NemesIIS attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+      "pubDate": "Tue, 15 Dec 2026 11:00:30 -0500",
       "source": "BleepingComputer"
     }
   ]
