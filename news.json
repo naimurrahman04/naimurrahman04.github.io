@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T23:42:49Z",
+  "updated": "2026-12-17T04:19:16Z",
   "items": [
     {
       "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
@@ -32,6 +32,12 @@
       "source": "The Hacker News"
     },
     {
+      "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+      "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+      "pubDate": "Wed, 16 Dec 2026 20:34:34 -0500",
+      "source": "BleepingComputer"
+    },
+    {
       "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
       "link": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
       "pubDate": "Wed, 16 Dec 2026 17:32:21 -0500",
@@ -47,12 +53,6 @@
       "title": "Resy dining reservation service taken offline after security incident",
       "link": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
       "pubDate": "Wed, 16 Dec 2026 15:46:03 -0500",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
-      "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
-      "pubDate": "Wed, 16 Dec 2026 15:42:34 -0500",
       "source": "BleepingComputer"
     }
   ]
