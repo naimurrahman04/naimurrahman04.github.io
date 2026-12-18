@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-18T17:16:03Z",
+  "updated": "2026-12-18T21:29:54Z",
   "items": [
+    {
+      "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+      "link": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+      "pubDate": "Fri, 18 Dec 2026 23:15:31 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+      "pubDate": "Fri, 18 Dec 2026 23:14:35 +0530",
+      "source": "The Hacker News"
+    },
     {
       "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
       "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
@@ -20,39 +32,27 @@
       "source": "The Hacker News"
     },
     {
-      "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
-      "link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
-      "pubDate": "Fri, 18 Dec 2026 16:43:35 +0530",
-      "source": "The Hacker News"
+      "title": "FreshBooks takes accounting platform offline after security threat",
+      "link": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+      "pubDate": "Fri, 18 Dec 2026 16:11:31 -0500",
+      "source": "BleepingComputer"
     },
     {
-      "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
-      "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
-      "pubDate": "Fri, 18 Dec 2026 14:26:08 +0530",
-      "source": "The Hacker News"
+      "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+      "link": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+      "pubDate": "Fri, 18 Dec 2026 15:12:09 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Side-channel attack could leak 1Password vault data to any site",
+      "link": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+      "pubDate": "Fri, 18 Dec 2026 14:54:51 -0500",
+      "source": "BleepingComputer"
     },
     {
       "title": "Chatbots Are Your Frontline and Your Biggest Risk",
       "link": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
       "pubDate": "Fri, 18 Dec 2026 10:00:10 -0500",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
-      "pubDate": "Fri, 18 Dec 2026 06:24:48 -0500",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "Deloitte data breach exposed info of nearly 390,000 employees",
-      "link": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
-      "pubDate": "Fri, 18 Dec 2026 05:20:40 -0500",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
-      "pubDate": "Fri, 18 Dec 2026 04:16:32 -0500",
       "source": "BleepingComputer"
     }
   ]
