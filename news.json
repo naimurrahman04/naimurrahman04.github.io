@@ -1,58 +1,58 @@
 {
-  "updated": "2026-12-18T03:39:12Z",
+  "updated": "2026-12-18T11:52:46Z",
   "items": [
     {
-      "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
-      "link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
-      "pubDate": "Fri, 18 Dec 2026 01:18:21 +0530",
+      "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+      "link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+      "pubDate": "Fri, 18 Dec 2026 16:43:35 +0530",
       "source": "The Hacker News"
     },
     {
-      "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
-      "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
-      "pubDate": "Fri, 18 Dec 2026 00:25:47 +0530",
+      "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+      "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+      "pubDate": "Fri, 18 Dec 2026 14:26:08 +0530",
       "source": "The Hacker News"
     },
     {
-      "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
-      "link": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
-      "pubDate": "Thu, 17 Dec 2026 20:25:00 +0530",
+      "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+      "link": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+      "pubDate": "Fri, 18 Dec 2026 11:34:58 +0530",
       "source": "The Hacker News"
     },
     {
-      "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
-      "link": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
-      "pubDate": "Thu, 17 Dec 2026 20:19:19 +0530",
+      "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+      "pubDate": "Fri, 18 Dec 2026 11:30:54 +0530",
       "source": "The Hacker News"
     },
     {
-      "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
-      "link": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
-      "pubDate": "Thu, 17 Dec 2026 19:54:20 +0530",
+      "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+      "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+      "pubDate": "Fri, 18 Dec 2026 10:51:43 +0530",
       "source": "The Hacker News"
     },
     {
-      "title": "Booking.com warns of third-party breach exposing ID verification data",
-      "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
-      "pubDate": "Thu, 17 Dec 2026 15:19:23 -0500",
+      "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+      "pubDate": "Fri, 18 Dec 2026 06:24:48 -0500",
       "source": "BleepingComputer"
     },
     {
-      "title": "Redis suffers security breach exposing customer database backups",
-      "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
-      "pubDate": "Thu, 17 Dec 2026 14:24:00 -0500",
+      "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+      "link": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+      "pubDate": "Fri, 18 Dec 2026 05:20:40 -0500",
       "source": "BleepingComputer"
     },
     {
-      "title": "Germany sends Android device alerts to Keenadu malware victims",
-      "link": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
-      "pubDate": "Thu, 17 Dec 2026 12:32:37 -0500",
+      "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+      "pubDate": "Fri, 18 Dec 2026 04:16:32 -0500",
       "source": "BleepingComputer"
     },
     {
-      "title": "PHP fixes two critical RCE flaws in Apache mod_php",
-      "link": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
-      "pubDate": "Thu, 17 Dec 2026 11:38:25 -0500",
+      "title": "1Password links November security breach to fake job interview",
+      "link": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+      "pubDate": "Fri, 18 Dec 2026 03:13:51 -0500",
       "source": "BleepingComputer"
     }
   ]
