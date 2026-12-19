@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T11:22:38Z",
+  "updated": "2026-12-19T16:24:47Z",
   "items": [
     {
       "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
@@ -18,6 +18,18 @@
       "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
       "pubDate": "Sat, 19 Dec 2026 12:19:06 +0530",
       "source": "The Hacker News"
+    },
+    {
+      "title": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
+      "link": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
+      "pubDate": "Sat, 19 Dec 2026 10:26:32 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+      "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+      "pubDate": "Sat, 19 Dec 2026 10:17:34 -0500",
+      "source": "BleepingComputer"
     },
     {
       "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
@@ -41,18 +53,6 @@
       "title": "FreshBooks takes accounting platform offline after security threat",
       "link": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
       "pubDate": "Fri, 18 Dec 2026 16:11:31 -0500",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
-      "link": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
-      "pubDate": "Fri, 18 Dec 2026 15:12:09 -0500",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "Side-channel attack could leak 1Password vault data to any site",
-      "link": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
-      "pubDate": "Fri, 18 Dec 2026 14:54:51 -0500",
       "source": "BleepingComputer"
     }
   ]
