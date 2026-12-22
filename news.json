@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-21T23:58:06Z",
+  "updated": "2026-12-22T05:54:45Z",
   "items": [
+    {
+      "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+      "link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+      "pubDate": "Tue, 22 Dec 2026 08:09:40 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+      "link": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+      "pubDate": "Tue, 22 Dec 2026 07:58:11 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+      "link": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+      "pubDate": "Tue, 22 Dec 2026 07:56:28 +0530",
+      "source": "The Hacker News"
+    },
     {
       "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
       "link": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
@@ -11,24 +29,6 @@
       "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
       "link": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
       "pubDate": "Tue, 22 Dec 2026 00:03:29 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
-      "link": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
-      "pubDate": "Mon, 21 Dec 2026 23:39:44 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
-      "link": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
-      "pubDate": "Mon, 21 Dec 2026 23:26:57 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
-      "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
-      "pubDate": "Mon, 21 Dec 2026 20:40:41 +0530",
       "source": "The Hacker News"
     },
     {
