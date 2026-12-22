@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-22T05:54:45Z",
+  "updated": "2026-12-22T13:20:26Z",
   "items": [
+    {
+      "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+      "link": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+      "pubDate": "Tue, 22 Dec 2026 17:31:04 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+      "link": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+      "pubDate": "Tue, 22 Dec 2026 17:30:00 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+      "link": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+      "pubDate": "Tue, 22 Dec 2026 14:21:20 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
+      "link": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+      "pubDate": "Tue, 22 Dec 2026 13:03:08 +0530",
+      "source": "The Hacker News"
+    },
     {
       "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
       "link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
@@ -8,51 +32,27 @@
       "source": "The Hacker News"
     },
     {
-      "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
-      "link": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
-      "pubDate": "Tue, 22 Dec 2026 07:58:11 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
-      "link": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
-      "pubDate": "Tue, 22 Dec 2026 07:56:28 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
-      "link": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
-      "pubDate": "Tue, 22 Dec 2026 00:23:31 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
-      "link": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
-      "pubDate": "Tue, 22 Dec 2026 00:03:29 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Yazio data breach exposes personal data of 26.5 million users",
-      "link": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
-      "pubDate": "Mon, 21 Dec 2026 18:00:16 -0500",
+      "title": "Archetyp dark web marketplace admin gets nine years in prison",
+      "link": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
+      "pubDate": "Tue, 22 Dec 2026 07:17:34 -0500",
       "source": "BleepingComputer"
     },
     {
-      "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
-      "link": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
-      "pubDate": "Mon, 21 Dec 2026 16:02:55 -0500",
+      "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+      "link": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+      "pubDate": "Tue, 22 Dec 2026 06:11:31 -0500",
       "source": "BleepingComputer"
     },
     {
-      "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
-      "link": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
-      "pubDate": "Mon, 21 Dec 2026 14:02:59 -0500",
+      "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+      "pubDate": "Tue, 22 Dec 2026 05:05:05 -0500",
       "source": "BleepingComputer"
     },
     {
-      "title": "LastPass warns of new phishing attacks targeting master passwords",
-      "link": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
-      "pubDate": "Mon, 21 Dec 2026 11:01:21 -0500",
+      "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
+      "link": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
+      "pubDate": "Tue, 22 Dec 2026 04:01:11 -0500",
       "source": "BleepingComputer"
     }
   ]
