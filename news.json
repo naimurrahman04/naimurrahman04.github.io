@@ -1,58 +1,58 @@
 {
-  "updated": "2026-12-23T12:58:39Z",
+  "updated": "2026-12-23T22:29:10Z",
   "items": [
     {
-      "title": "Why Helpdesk Verification Has to Work Both Ways",
-      "link": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
-      "pubDate": "Wed, 23 Dec 2026 17:13:04 +0530",
+      "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+      "link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+      "pubDate": "Thu, 24 Dec 2026 01:06:16 +0530",
       "source": "The Hacker News"
     },
     {
-      "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
-      "link": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
-      "pubDate": "Wed, 23 Dec 2026 17:11:17 +0530",
+      "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+      "link": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+      "pubDate": "Wed, 23 Dec 2026 22:20:51 +0530",
       "source": "The Hacker News"
     },
     {
-      "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
-      "link": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
-      "pubDate": "Wed, 23 Dec 2026 15:30:46 +0530",
+      "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+      "link": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+      "pubDate": "Wed, 23 Dec 2026 21:39:00 +0530",
       "source": "The Hacker News"
     },
     {
-      "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
-      "link": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
-      "pubDate": "Wed, 23 Dec 2026 13:51:46 +0530",
+      "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+      "link": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+      "pubDate": "Wed, 23 Dec 2026 21:13:25 +0530",
       "source": "The Hacker News"
     },
     {
-      "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
-      "link": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
-      "pubDate": "Wed, 23 Dec 2026 13:36:55 +0530",
+      "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+      "link": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+      "pubDate": "Wed, 23 Dec 2026 20:59:06 +0530",
       "source": "The Hacker News"
     },
     {
-      "title": "Financial services giant Voya discloses data breach affecting advisors",
-      "link": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
-      "pubDate": "Wed, 23 Dec 2026 05:40:05 -0500",
+      "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+      "link": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+      "pubDate": "Wed, 23 Dec 2026 15:56:29 -0500",
       "source": "BleepingComputer"
     },
     {
-      "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
-      "pubDate": "Wed, 23 Dec 2026 04:34:17 -0500",
+      "title": "Australian agencies pause online services over holidays to thwart hackers",
+      "link": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+      "pubDate": "Wed, 23 Dec 2026 15:19:22 -0500",
       "source": "BleepingComputer"
     },
     {
-      "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
-      "link": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
-      "pubDate": "Wed, 23 Dec 2026 03:30:49 -0500",
+      "title": "W3C resets all account passwords after hackers breach its systems",
+      "link": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+      "pubDate": "Wed, 23 Dec 2026 13:33:14 -0500",
       "source": "BleepingComputer"
     },
     {
-      "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
-      "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
-      "pubDate": "Tue, 22 Dec 2026 17:32:06 -0500",
+      "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+      "link": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+      "pubDate": "Wed, 23 Dec 2026 12:40:49 -0500",
       "source": "BleepingComputer"
     }
   ]
