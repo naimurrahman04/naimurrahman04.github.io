@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-24T13:05:18Z",
+  "updated": "2026-12-24T22:25:16Z",
   "items": [
+    {
+      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+      "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+      "pubDate": "Thu, 24 Dec 2026 21:32:30 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+      "link": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+      "pubDate": "Thu, 24 Dec 2026 19:39:37 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+      "link": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+      "pubDate": "Thu, 24 Dec 2026 19:36:20 +0530",
+      "source": "The Hacker News"
+    },
     {
       "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
       "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
@@ -14,22 +32,16 @@
       "source": "The Hacker News"
     },
     {
-      "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
-      "link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
-      "pubDate": "Thu, 24 Dec 2026 12:02:03 +0530",
-      "source": "The Hacker News"
+      "title": "Singapore healthcare data breach impacts 1.1 million people",
+      "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+      "pubDate": "Thu, 24 Dec 2026 15:35:45 -0500",
+      "source": "BleepingComputer"
     },
     {
-      "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
-      "pubDate": "Thu, 24 Dec 2026 11:18:28 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
-      "link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
-      "pubDate": "Thu, 24 Dec 2026 01:06:16 +0530",
-      "source": "The Hacker News"
+      "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+      "link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+      "pubDate": "Thu, 24 Dec 2026 09:00:43 -0500",
+      "source": "BleepingComputer"
     },
     {
       "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
@@ -41,18 +53,6 @@
       "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
       "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
       "pubDate": "Thu, 24 Dec 2026 05:50:25 -0500",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "MongoDB warns of critical flaw enabling admin password resets",
-      "link": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
-      "pubDate": "Thu, 24 Dec 2026 04:49:51 -0500",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "Casio says Yotpo breach exposed 1.35 million customer records",
-      "link": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
-      "pubDate": "Wed, 23 Dec 2026 15:56:29 -0500",
       "source": "BleepingComputer"
     }
   ]
