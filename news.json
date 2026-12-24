@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-24T04:35:43Z",
+  "updated": "2026-12-24T13:05:18Z",
   "items": [
+    {
+      "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+      "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+      "pubDate": "Thu, 24 Dec 2026 14:54:19 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+      "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+      "pubDate": "Thu, 24 Dec 2026 14:54:16 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+      "link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+      "pubDate": "Thu, 24 Dec 2026 12:02:03 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+      "pubDate": "Thu, 24 Dec 2026 11:18:28 +0530",
+      "source": "The Hacker News"
+    },
     {
       "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
       "link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
@@ -8,51 +32,27 @@
       "source": "The Hacker News"
     },
     {
-      "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
-      "link": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
-      "pubDate": "Wed, 23 Dec 2026 22:20:51 +0530",
-      "source": "The Hacker News"
+      "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+      "pubDate": "Thu, 24 Dec 2026 08:02:50 -0500",
+      "source": "BleepingComputer"
     },
     {
-      "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
-      "link": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
-      "pubDate": "Wed, 23 Dec 2026 21:39:00 +0530",
-      "source": "The Hacker News"
+      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+      "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+      "pubDate": "Thu, 24 Dec 2026 05:50:25 -0500",
+      "source": "BleepingComputer"
     },
     {
-      "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
-      "link": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
-      "pubDate": "Wed, 23 Dec 2026 21:13:25 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
-      "link": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
-      "pubDate": "Wed, 23 Dec 2026 20:59:06 +0530",
-      "source": "The Hacker News"
+      "title": "MongoDB warns of critical flaw enabling admin password resets",
+      "link": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+      "pubDate": "Thu, 24 Dec 2026 04:49:51 -0500",
+      "source": "BleepingComputer"
     },
     {
       "title": "Casio says Yotpo breach exposed 1.35 million customer records",
       "link": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
       "pubDate": "Wed, 23 Dec 2026 15:56:29 -0500",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "Australian agencies pause online services over holidays to thwart hackers",
-      "link": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
-      "pubDate": "Wed, 23 Dec 2026 15:19:22 -0500",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "W3C resets all account passwords after hackers breach its systems",
-      "link": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
-      "pubDate": "Wed, 23 Dec 2026 13:33:14 -0500",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
-      "link": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
-      "pubDate": "Wed, 23 Dec 2026 12:40:49 -0500",
       "source": "BleepingComputer"
     }
   ]
