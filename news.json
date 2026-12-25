@@ -1,34 +1,34 @@
 {
-  "updated": "2026-12-25T04:15:26Z",
+  "updated": "2026-12-25T12:56:22Z",
   "items": [
     {
-      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
-      "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
-      "pubDate": "Thu, 24 Dec 2026 21:32:30 +0530",
+      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+      "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+      "pubDate": "Fri, 25 Dec 2026 15:31:01 +0530",
       "source": "The Hacker News"
     },
     {
-      "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
-      "link": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
-      "pubDate": "Thu, 24 Dec 2026 19:39:37 +0530",
+      "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+      "link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+      "pubDate": "Fri, 25 Dec 2026 14:45:38 +0530",
       "source": "The Hacker News"
     },
     {
-      "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
-      "link": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
-      "pubDate": "Thu, 24 Dec 2026 19:36:20 +0530",
+      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+      "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+      "pubDate": "Fri, 25 Dec 2026 12:23:34 +0530",
       "source": "The Hacker News"
     },
     {
-      "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
-      "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
-      "pubDate": "Thu, 24 Dec 2026 14:54:19 +0530",
+      "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+      "link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+      "pubDate": "Fri, 25 Dec 2026 11:39:38 +0530",
       "source": "The Hacker News"
     },
     {
-      "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
-      "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
-      "pubDate": "Thu, 24 Dec 2026 14:54:16 +0530",
+      "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+      "link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+      "pubDate": "Fri, 25 Dec 2026 11:16:28 +0530",
       "source": "The Hacker News"
     },
     {
