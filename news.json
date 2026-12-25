@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-25T12:56:22Z",
+  "updated": "2026-12-25T22:23:08Z",
   "items": [
+    {
+      "title": "Attacker Abuses University\u2019s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+      "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+      "pubDate": "Fri, 25 Dec 2026 23:58:52 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+      "pubDate": "Fri, 25 Dec 2026 22:49:21 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+      "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+      "pubDate": "Fri, 25 Dec 2026 21:23:47 +0530",
+      "source": "The Hacker News"
+    },
     {
       "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
       "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
@@ -14,22 +32,10 @@
       "source": "The Hacker News"
     },
     {
-      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
-      "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
-      "pubDate": "Fri, 25 Dec 2026 12:23:34 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
-      "link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
-      "pubDate": "Fri, 25 Dec 2026 11:39:38 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
-      "link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
-      "pubDate": "Fri, 25 Dec 2026 11:16:28 +0530",
-      "source": "The Hacker News"
+      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+      "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+      "pubDate": "Fri, 25 Dec 2026 10:21:32 -0500",
+      "source": "BleepingComputer"
     },
     {
       "title": "Singapore healthcare data breach impacts 1.1 million people",
@@ -47,12 +53,6 @@
       "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
       "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
       "pubDate": "Thu, 24 Dec 2026 08:02:50 -0500",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
-      "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
-      "pubDate": "Thu, 24 Dec 2026 05:50:25 -0500",
       "source": "BleepingComputer"
     }
   ]
