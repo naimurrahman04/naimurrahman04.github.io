@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-26T04:13:44Z",
+  "updated": "2026-12-26T12:17:01Z",
   "items": [
+    {
+      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+      "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+      "pubDate": "Sat, 26 Dec 2026 14:17:44 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supr\u00e9 Customers\u2019 Credit Card Data",
+      "link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+      "pubDate": "Sat, 26 Dec 2026 12:16:11 +0530",
+      "source": "The Hacker News"
+    },
     {
       "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
       "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
@@ -17,18 +29,6 @@
       "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
       "link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
       "pubDate": "Fri, 25 Dec 2026 22:49:21 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-      "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
-      "pubDate": "Fri, 25 Dec 2026 21:23:47 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-      "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
-      "pubDate": "Fri, 25 Dec 2026 15:31:01 +0530",
       "source": "The Hacker News"
     },
     {
