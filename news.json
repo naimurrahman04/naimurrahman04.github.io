@@ -1,6 +1,12 @@
 {
-  "updated": "2026-12-25T22:23:08Z",
+  "updated": "2026-12-26T04:13:44Z",
   "items": [
+    {
+      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+      "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+      "pubDate": "Sat, 26 Dec 2026 03:40:54 +0530",
+      "source": "The Hacker News"
+    },
     {
       "title": "Attacker Abuses University\u2019s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
       "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
@@ -23,12 +29,6 @@
       "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
       "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
       "pubDate": "Fri, 25 Dec 2026 15:31:01 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
-      "link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
-      "pubDate": "Fri, 25 Dec 2026 14:45:38 +0530",
       "source": "The Hacker News"
     },
     {
