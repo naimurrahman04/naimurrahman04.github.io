@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T12:17:01Z",
+  "updated": "2026-12-26T21:17:30Z",
   "items": [
     {
       "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
@@ -20,6 +20,24 @@
       "source": "The Hacker News"
     },
     {
+      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+      "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+      "pubDate": "Sat, 26 Dec 2026 11:49:38 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+      "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+      "pubDate": "Sat, 26 Dec 2026 10:32:34 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+      "link": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+      "pubDate": "Sat, 26 Dec 2026 09:31:40 -0500",
+      "source": "BleepingComputer"
+    },
+    {
       "title": "Attacker Abuses University\u2019s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
       "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
       "pubDate": "Fri, 25 Dec 2026 23:58:52 +0530",
@@ -35,24 +53,6 @@
       "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
       "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
       "pubDate": "Fri, 25 Dec 2026 10:21:32 -0500",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "Singapore healthcare data breach impacts 1.1 million people",
-      "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
-      "pubDate": "Thu, 24 Dec 2026 15:35:45 -0500",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
-      "link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
-      "pubDate": "Thu, 24 Dec 2026 09:00:43 -0500",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
-      "pubDate": "Thu, 24 Dec 2026 08:02:50 -0500",
       "source": "BleepingComputer"
     }
   ]
