@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-27T12:31:18Z",
+  "updated": "2026-12-27T21:47:55Z",
   "items": [
+    {
+      "title": "Vodafone data breach exposes banking details of some UK customers",
+      "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+      "pubDate": "Sun, 27 Dec 2026 11:40:59 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Rogers warns of data breach impacting internet and TV customers",
+      "link": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+      "pubDate": "Sun, 27 Dec 2026 10:37:46 -0500",
+      "source": "BleepingComputer"
+    },
     {
       "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
       "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
@@ -42,18 +54,6 @@
       "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
       "pubDate": "Fri, 25 Dec 2026 23:58:52 +0530",
       "source": "The Hacker News"
-    },
-    {
-      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
-      "pubDate": "Fri, 25 Dec 2026 22:49:21 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
-      "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
-      "pubDate": "Fri, 25 Dec 2026 10:21:32 -0500",
-      "source": "BleepingComputer"
     }
   ]
 }
