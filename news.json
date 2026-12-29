@@ -1,58 +1,58 @@
 {
-  "updated": "2026-12-28T15:22:31Z",
+  "updated": "2026-12-29T01:25:24Z",
   "items": [
     {
-      "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
-      "link": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
-      "pubDate": "Mon, 28 Dec 2026 11:16:55 +0530",
+      "title": "\u26a1 Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+      "link": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+      "pubDate": "Mon, 28 Dec 2026 22:30:39 +0530",
       "source": "The Hacker News"
     },
     {
-      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
-      "link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
-      "pubDate": "Mon, 28 Dec 2026 10:04:56 +0530",
+      "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+      "link": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+      "pubDate": "Mon, 28 Dec 2026 21:57:40 +0530",
       "source": "The Hacker News"
     },
     {
-      "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
-      "link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
-      "pubDate": "Mon, 28 Dec 2026 09:46:20 +0530",
+      "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+      "link": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+      "pubDate": "Mon, 28 Dec 2026 21:39:24 +0530",
       "source": "The Hacker News"
     },
     {
-      "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
-      "link": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
-      "pubDate": "Mon, 28 Dec 2026 09:19:24 +0530",
+      "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+      "link": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+      "pubDate": "Mon, 28 Dec 2026 21:34:50 +0530",
       "source": "The Hacker News"
     },
     {
-      "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
-      "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
-      "pubDate": "Mon, 28 Dec 2026 08:34:29 +0530",
+      "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+      "link": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+      "pubDate": "Mon, 28 Dec 2026 21:17:05 +0530",
       "source": "The Hacker News"
     },
     {
-      "title": "Microsoft to disable Exchange Online basic auth by default in January",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
-      "pubDate": "Mon, 28 Dec 2026 09:39:18 -0500",
+      "title": "Japan suspends some online services after My Number Portal breach",
+      "link": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+      "pubDate": "Mon, 28 Dec 2026 17:51:08 -0500",
       "source": "BleepingComputer"
     },
     {
-      "title": "Microsoft Teams now lets admins block custom file extensions",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
-      "pubDate": "Mon, 28 Dec 2026 08:28:56 -0500",
+      "title": "Blackboard confirms security breach behind global LMS outage",
+      "link": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+      "pubDate": "Mon, 28 Dec 2026 16:37:41 -0500",
       "source": "BleepingComputer"
     },
     {
-      "title": "Academic publishing giant Springer Nature hit by cyberattack",
-      "link": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
-      "pubDate": "Mon, 28 Dec 2026 07:23:41 -0500",
+      "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+      "pubDate": "Mon, 28 Dec 2026 14:59:35 -0500",
       "source": "BleepingComputer"
     },
     {
-      "title": "Vodafone data breach exposes banking details of some UK customers",
-      "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
-      "pubDate": "Sun, 27 Dec 2026 11:40:59 -0500",
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "pubDate": "Mon, 28 Dec 2026 10:45:22 -0500",
       "source": "BleepingComputer"
     }
   ]
