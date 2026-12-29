@@ -1,58 +1,58 @@
 {
-  "updated": "2026-12-29T01:25:24Z",
+  "updated": "2026-12-29T14:24:44Z",
   "items": [
     {
-      "title": "\u26a1 Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
-      "link": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
-      "pubDate": "Mon, 28 Dec 2026 22:30:39 +0530",
+      "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+      "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+      "pubDate": "Tue, 29 Dec 2026 18:16:39 +0530",
       "source": "The Hacker News"
     },
     {
-      "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
-      "link": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
-      "pubDate": "Mon, 28 Dec 2026 21:57:40 +0530",
+      "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+      "link": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+      "pubDate": "Tue, 29 Dec 2026 18:01:15 +0530",
       "source": "The Hacker News"
     },
     {
-      "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
-      "link": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
-      "pubDate": "Mon, 28 Dec 2026 21:39:24 +0530",
+      "title": "A Defensive Framework to Mitigate Agentic Attacks",
+      "link": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
+      "pubDate": "Tue, 29 Dec 2026 17:45:11 +0530",
       "source": "The Hacker News"
     },
     {
-      "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
-      "link": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
-      "pubDate": "Mon, 28 Dec 2026 21:34:50 +0530",
+      "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
+      "link": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+      "pubDate": "Tue, 29 Dec 2026 17:33:05 +0530",
       "source": "The Hacker News"
     },
     {
-      "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
-      "link": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
-      "pubDate": "Mon, 28 Dec 2026 21:17:05 +0530",
+      "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+      "pubDate": "Tue, 29 Dec 2026 13:20:25 +0530",
       "source": "The Hacker News"
     },
     {
-      "title": "Japan suspends some online services after My Number Portal breach",
-      "link": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
-      "pubDate": "Mon, 28 Dec 2026 17:51:08 -0500",
+      "title": "Red Hat takes Ansible Galaxy offline following security breach",
+      "link": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+      "pubDate": "Tue, 29 Dec 2026 07:28:42 -0500",
       "source": "BleepingComputer"
     },
     {
-      "title": "Blackboard confirms security breach behind global LMS outage",
-      "link": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
-      "pubDate": "Mon, 28 Dec 2026 16:37:41 -0500",
+      "title": "Microsoft Defender fails to block malicious sites on iPhones",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
+      "pubDate": "Tue, 29 Dec 2026 05:56:50 -0500",
       "source": "BleepingComputer"
     },
     {
-      "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
-      "pubDate": "Mon, 28 Dec 2026 14:59:35 -0500",
+      "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+      "pubDate": "Tue, 29 Dec 2026 04:16:32 -0500",
       "source": "BleepingComputer"
     },
     {
-      "title": "Mistral AI discloses breach, asks users to rotate credentials",
-      "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
-      "pubDate": "Mon, 28 Dec 2026 10:45:22 -0500",
+      "title": "Citrix discloses breach, urges customers to rotate credentials",
+      "link": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+      "pubDate": "Tue, 29 Dec 2026 03:14:58 -0500",
       "source": "BleepingComputer"
     }
   ]
