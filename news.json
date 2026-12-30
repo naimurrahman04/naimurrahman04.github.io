@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-30T04:38:11Z",
+  "updated": "2026-12-30T13:31:28Z",
   "items": [
+    {
+      "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+      "link": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+      "pubDate": "Wed, 30 Dec 2026 17:12:48 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+      "link": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+      "pubDate": "Wed, 30 Dec 2026 13:27:59 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+      "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+      "pubDate": "Wed, 30 Dec 2026 10:48:45 +0530",
+      "source": "The Hacker News"
+    },
     {
       "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
       "link": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
@@ -8,52 +26,34 @@
       "source": "The Hacker News"
     },
     {
+      "title": "Webinar: Why protecting passwords is no longer enough",
+      "link": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
+      "pubDate": "Wed, 30 Dec 2026 08:10:18 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+      "link": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+      "pubDate": "Wed, 30 Dec 2026 07:51:52 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+      "link": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+      "pubDate": "Wed, 30 Dec 2026 04:16:32 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+      "link": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+      "pubDate": "Wed, 30 Dec 2026 03:14:11 -0500",
+      "source": "BleepingComputer"
+    },
+    {
       "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
       "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
       "pubDate": "Tue, 29 Dec 2026 21:41:48 +0530",
       "source": "The Hacker News"
-    },
-    {
-      "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
-      "link": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
-      "pubDate": "Tue, 29 Dec 2026 21:41:45 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
-      "link": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
-      "pubDate": "Tue, 29 Dec 2026 21:37:53 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
-      "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
-      "pubDate": "Tue, 29 Dec 2026 18:16:39 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "PaperCut patches seven flaws exploited in zero-day attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
-      "pubDate": "Tue, 29 Dec 2026 15:36:45 -0500",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
-      "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
-      "pubDate": "Tue, 29 Dec 2026 14:17:32 -0500",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "Wyoming declares state of emergency after flood of cyberattacks",
-      "link": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
-      "pubDate": "Tue, 29 Dec 2026 11:32:43 -0500",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
-      "link": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
-      "pubDate": "Tue, 29 Dec 2026 10:00:16 -0500",
-      "source": "BleepingComputer"
     }
   ]
 }
