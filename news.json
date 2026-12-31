@@ -1,6 +1,12 @@
 {
-  "updated": "2026-12-31T13:46:40Z",
+  "updated": "2026-12-31T23:03:00Z",
   "items": [
+    {
+      "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+      "link": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+      "pubDate": "Thu, 31 Dec 2026 20:47:26 +0530",
+      "source": "The Hacker News"
+    },
     {
       "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
       "link": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
@@ -26,33 +32,27 @@
       "source": "The Hacker News"
     },
     {
-      "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
-      "link": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
-      "pubDate": "Thu, 31 Dec 2026 07:47:50 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "New Vim flaw allows Linux, macOS command execution when opening files",
-      "link": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
-      "pubDate": "Thu, 31 Dec 2026 03:15:23 -0500",
+      "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+      "link": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+      "pubDate": "Thu, 31 Dec 2026 15:56:54 -0500",
       "source": "BleepingComputer"
     },
     {
-      "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
-      "link": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
-      "pubDate": "Wed, 30 Dec 2026 17:47:28 -0500",
+      "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+      "link": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+      "pubDate": "Thu, 31 Dec 2026 11:14:11 -0500",
       "source": "BleepingComputer"
     },
     {
-      "title": "Princess Cruises phishing emails use real customer booking data",
-      "link": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
-      "pubDate": "Wed, 30 Dec 2026 11:31:42 -0500",
+      "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+      "link": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+      "pubDate": "Thu, 31 Dec 2026 10:49:47 -0500",
       "source": "BleepingComputer"
     },
     {
-      "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
-      "link": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
-      "pubDate": "Wed, 30 Dec 2026 10:26:18 -0500",
+      "title": "Zoho confirms data breach after hackers compromise employee accounts",
+      "link": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+      "pubDate": "Thu, 31 Dec 2026 09:45:30 -0500",
       "source": "BleepingComputer"
     }
   ]
