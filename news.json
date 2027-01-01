@@ -1,6 +1,12 @@
 {
-  "updated": "2026-12-31T23:03:00Z",
+  "updated": "2027-01-01T04:59:00Z",
   "items": [
+    {
+      "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+      "link": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+      "pubDate": "Fri, 01 Jan 2027 07:33:26 +0530",
+      "source": "The Hacker News"
+    },
     {
       "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
       "link": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
@@ -23,12 +29,6 @@
       "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
       "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
       "pubDate": "Thu, 31 Dec 2026 14:18:35 +0530",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
-      "link": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
-      "pubDate": "Thu, 31 Dec 2026 14:04:19 +0530",
       "source": "The Hacker News"
     },
     {
