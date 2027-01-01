@@ -1,35 +1,41 @@
 {
-  "updated": "2027-01-01T04:59:00Z",
+  "updated": "2027-01-01T14:22:27Z",
   "items": [
     {
-      "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
-      "link": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
-      "pubDate": "Fri, 01 Jan 2027 07:33:26 +0530",
+      "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+      "link": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+      "pubDate": "Fri, 01 Jan 2027 17:00:00 +0530",
       "source": "The Hacker News"
     },
     {
-      "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
-      "link": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
-      "pubDate": "Thu, 31 Dec 2026 20:47:26 +0530",
+      "title": "ProjectDiscovery\u2019s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+      "link": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+      "pubDate": "Fri, 01 Jan 2027 16:50:28 +0530",
       "source": "The Hacker News"
     },
     {
-      "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
-      "link": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
-      "pubDate": "Thu, 31 Dec 2026 17:24:01 +0530",
+      "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+      "link": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+      "pubDate": "Fri, 01 Jan 2027 16:02:44 +0530",
       "source": "The Hacker News"
     },
     {
-      "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google\u2019s Gemini 4 Code Theft",
-      "link": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
-      "pubDate": "Thu, 31 Dec 2026 14:21:31 +0530",
+      "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+      "link": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+      "pubDate": "Fri, 01 Jan 2027 12:32:29 +0530",
       "source": "The Hacker News"
     },
     {
-      "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
-      "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
-      "pubDate": "Thu, 31 Dec 2026 14:18:35 +0530",
+      "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+      "link": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+      "pubDate": "Fri, 01 Jan 2027 12:24:38 +0530",
       "source": "The Hacker News"
+    },
+    {
+      "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+      "link": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+      "pubDate": "Fri, 01 Jan 2027 08:31:39 -0500",
+      "source": "BleepingComputer"
     },
     {
       "title": "Virginia declares state of emergency over escalating AI cyberattacks",
@@ -47,12 +53,6 @@
       "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
       "link": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
       "pubDate": "Thu, 31 Dec 2026 10:49:47 -0500",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "Zoho confirms data breach after hackers compromise employee accounts",
-      "link": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
-      "pubDate": "Thu, 31 Dec 2026 09:45:30 -0500",
       "source": "BleepingComputer"
     }
   ]
